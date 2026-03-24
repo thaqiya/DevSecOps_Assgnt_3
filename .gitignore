@@ -1,0 +1,4 @@
+# .gitignore
+filebeat/filebeat.yml
+service-account-key.json
+.env
